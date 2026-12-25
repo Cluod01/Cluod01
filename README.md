@@ -20,13 +20,13 @@
 ## 🎯 Hakkımda
 
 Bilecik Şeyh Edebali Üniversitesi'nde **Elektrik-Elektronik Mühendisliği 4. sınıf** öğrencisiyim.
-Otonom hava araçları, robotik ve bilgisayarlı görü üzerine çalışıyorum.
+Otonom hava araçları, robotik, bilgisayarlı görü, güç elektroniği ve güneş enerjisi sistemleri üzerine çalışıyorum.
 
 ```python
 class Hasan:
     takim      = "ASTRON"
     yarisma    = "TEKNOFEST Savaşan İHA"
-    odak       = ["Otonom uçuş", "Bilgisayarlı görü", "Robotik"]
+    odak       = ["Otonom uçuş", "Bilgisayarlı görü", "Robotik", "Güç elektroniği", "PV sistemler"]
     ogreniyor  = ["PyTorch", "ROS 2", "PX4"]
     merak      = "Zorlu koşullarda (gece, sis, arazi) çok modlu algılama"
 ```
@@ -72,6 +72,29 @@ ASTRON takımında hava savunma sistemi (HSS) görevi ve QR kod algılama üzeri
 </tr>
 </table>
 
+## ⚡ Elektrik-Elektronik Projeleri
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☀️ Güneş Enerjisi (PV) Sistem Tasarımı
+PVsyst ile belirli alanlara özel güneş paneli projeleri.
+
+`PVsyst` `Yenilenebilir Enerji`
+
+</td>
+<td width="50%" valign="top">
+
+### 💡 12 V DC Dimmer Devresi
+12 V DC yükün gücünü ayarlayan dimmer devresi ve diğer güç elektroniği devreleri.
+
+`Güç Elektroniği` `Devre Tasarımı`
+
+</td>
+</tr>
+</table>
+
 ## 🛠️ Teknolojiler
 
 <div align="center">
@@ -79,6 +102,11 @@ ASTRON takımında hava savunma sistemi (HSS) görevi ve QR kod algılama üzeri
 **Diller ve Araçlar**
 
 <img src="https://skillicons.dev/icons?i=python,matlab,pytorch,ros,linux,ubuntu,git,github,vscode" alt="teknolojiler"/>
+
+**Enerji ve Elektronik**
+
+<img src="https://img.shields.io/badge/PVsyst-F2A900?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/G%C3%BC%C3%A7_Elektroni%C4%9Fi-B22222?style=for-the-badge"/>
 
 **Robotik ve Yapay Zeka**
 
