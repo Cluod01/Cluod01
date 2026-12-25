@@ -1,6 +1,6 @@
-[<div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hasan%20Zeyid%20%C4%B0ba&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Elektrik-Elektronik%20M%C3%BChendisli%C4%9Fi%20%7C%20Otonom%20Sistemler&descAlignY=60&descSize=18" alt="Hasan Zeyid İba"/>
+<img width="100%" src="./banner.svg" alt="Hasan Zeyid İba - Elektrik-Elektronik Mühendisliği"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Otonom+%C4%B0HA+sistemleri+geli%C5%9Ftiriyorum;ROS+2+%2B+PX4+%2B+Gazebo;Bilgisayarl%C4%B1+g%C3%B6r%C3%BC+ve+derin+%C3%B6%C4%9Frenme" alt="typing"/>
 
@@ -9,11 +9,12 @@
 <img src="https://komarev.com/ghpvc/?username=Cluod01&label=Profil+ziyareti&color=2c5364&style=flat-square" alt="ziyaret"/>
 <a href="https://github.com/Cluod01?tab=followers"><img src="https://img.shields.io/github/followers/Cluod01?label=Takip%C3%A7i&style=flat-square&color=2c5364" alt="takipçi"/></a>
 
-<!-- Kendi adreslerini yazip bu iki satirin basindaki ve sonundaki yorum isaretlerini kaldir
-<br/>
-<a href="mailto:EPOSTA_ADRESIN"><img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/KULLANICI_ADIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
--->
+
+
+### 📬 Hızlı İletişim
+
+<a href="mailto:hasanzeyidiba@gmail.com"><img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"/></a>
+<a href="https://www.linkedin.com/in/hziba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 
 </div>
 
@@ -123,8 +124,6 @@ PVsyst ile belirli alanlara özel güneş paneli projeleri.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Cluod01&show_icons=true&theme=tokyonight&hide_border=true&locale=tr" alt="istatistik"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cluod01&layout=compact&theme=tokyonight&hide_border=true&locale=tr" alt="diller"/>
 
 <img src="https://streak-stats.demolab.com?user=Cluod01&theme=tokyonight&hide_border=true&locale=tr" alt="seri"/>
 
@@ -138,4 +137,3 @@ PVsyst ile belirli alanlara özel güneş paneli projeleri.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt=""/>
 
 </div>
-](https://www.linkedin.com/in/hziba/)
