@@ -120,19 +120,11 @@ PVsyst ile belirli alanlara özel güneş paneli projeleri.
 
 </div>
 
-## 📊 GitHub İstatistikleri
+## ⚙️ Çalışma Alanlarım
 
 <div align="center">
 
-
-<img src="https://streak-stats.demolab.com?user=Cluod01&theme=tokyonight&hide_border=true&locale=tr" alt="seri"/>
-
-## 🐍 Katkı Yılanı
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cluod01/Cluod01/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Cluod01/Cluod01/output/snake.svg" alt="katkı yılanı"/>
-</picture>
+<img width="100%" src="./panel.svg" alt="Otonom uçuş, bilgisayarlı görü, güç elektroniği, güneş enerjisi"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt=""/>
 
