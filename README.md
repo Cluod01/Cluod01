@@ -1,5 +1,7 @@
 <div align="center">
 
+<b>🇹🇷 Türkçe</b> | <a href="./README.en.md">🇬🇧 English</a>
+
 <img width="100%" src="./banner.svg" alt="Hasan Zeyid İba - Elektrik-Elektronik Mühendisliği"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Otonom+%C4%B0HA+sistemleri+geli%C5%9Ftiriyorum;ROS+2+%2B+PX4+%2B+Gazebo;Bilgisayarl%C4%B1+g%C3%B6r%C3%BC+ve+derin+%C3%B6%C4%9Frenme" alt="typing"/>
