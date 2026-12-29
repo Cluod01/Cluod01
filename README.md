@@ -81,18 +81,18 @@ ASTRON takımında hava savunma sistemi (HSS) görevi ve QR kod algılama üzeri
 <tr>
 <td width="50%" valign="top">
 
-### ☀️ Güneş Enerjisi (PV) Sistem Tasarımı
-PVsyst ile belirli alanlara özel güneş paneli projeleri.
+### ☀️ [Güneş Enerjisi (PV) Sistem Tasarımı](https://github.com/Cluod01/solar-pv-pvsyst)
+PVsyst ile 1 MW sabit eğimli ve 1.1 MW tek eksenli izleyici GES simülasyonları ve tekno-ekonomik analizler.
 
 `PVsyst` `Yenilenebilir Enerji`
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 12 V DC Dimmer Devresi
-12 V DC yükün gücünü ayarlayan dimmer devresi ve diğer güç elektroniği devreleri.
+### 💡 [Güç Elektroniği & 12 V DC Dimmer](https://github.com/Cluod01/power-electronics-psim)
+Altair PSIM güç elektroniği simülasyonları (doğrultucular, invertörler, dq/PQ kontrol, PLL) ve Proteus 12 V DC 555 PWM dimmer devresi.
 
-`Güç Elektroniği` `Devre Tasarımı`
+`Altair PSIM` `Proteus` `Güç Elektroniği`
 
 </td>
 </tr>
