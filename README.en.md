@@ -81,18 +81,18 @@ On team ASTRON, I work on the air defense system (HSS) task and QR code detectio
 <tr>
 <td width="50%" valign="top">
 
-### ☀️ Solar (PV) System Design
-Site-specific solar panel projects designed with PVsyst.
+### ☀️ [Solar (PV) System Design](https://github.com/Cluod01/solar-pv-pvsyst)
+Grid-connected 1 MW fixed-tilt and 1.1 MW single-axis tracker PV plant simulations and techno-economic analyses in PVsyst.
 
 `PVsyst` `Renewable Energy`
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 12 V DC Dimmer Circuit
-A dimmer circuit that adjusts the power of a 12 V DC load, plus other power electronics circuits.
+### 💡 [Power Electronics & 12 V DC Dimmer](https://github.com/Cluod01/power-electronics-psim)
+Altair PSIM power electronics simulations (rectifiers, inverters, dq/PQ control, PLL) and a Proteus 12 V DC 555 PWM dimmer circuit.
 
-`Power Electronics` `Circuit Design`
+`Altair PSIM` `Proteus` `Power Electronics`
 
 </td>
 </tr>
