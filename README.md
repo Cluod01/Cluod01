@@ -51,7 +51,7 @@ Python ile otonom kalkış, uçuş ve iniş.
 ### 🧠 [Model Karşılaştırma](https://github.com/Cluod01/model-karsilastirma)
 RUGD veri setinde farklı modellerin sınıflandırma başarısı: YOLO26, ResNet-50, ViT-B/16.
 
-`PyTorch` `Computer Vision`
+`PyTorch` `Bilgisayarlı Görü`
 
 </td>
 </tr>
