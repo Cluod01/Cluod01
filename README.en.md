@@ -40,7 +40,7 @@ class Hasan:
 <tr>
 <td width="50%" valign="top">
 
-### 🛩️ [Autonomous Flight Mission](https://github.com/Cluod01/otonom-ucus-gorevi)
+### 🛩️ [Autonomous Flight Mission](https://github.com/Cluod01/otonom-ucus-gorevi/blob/main/README.en.md)
 Autonomous takeoff, flight and landing with Python.
 
 `Python` `Autonomous Flight`
@@ -48,7 +48,7 @@ Autonomous takeoff, flight and landing with Python.
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [Model Comparison](https://github.com/Cluod01/model-karsilastirma)
+### 🧠 [Model Comparison](https://github.com/Cluod01/model-karsilastirma/blob/main/README.en.md)
 Classification performance of different models on the RUGD dataset: YOLO26, ResNet-50, ViT-B/16.
 
 `PyTorch` `Computer Vision`
@@ -58,7 +58,7 @@ Classification performance of different models on the RUGD dataset: YOLO26, ResN
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 [Istanbul House Price Classification](https://github.com/Cluod01/istanbul-ev-fiyat-siniflandirma)
+### 🏠 [Istanbul House Price Classification](https://github.com/Cluod01/istanbul-ev-fiyat-siniflandirma/blob/main/README.en.md)
 A classification study on house prices in Istanbul.
 
 `MATLAB` `Machine Learning`
@@ -81,7 +81,7 @@ On team ASTRON, I work on the air defense system (HSS) task and QR code detectio
 <tr>
 <td width="50%" valign="top">
 
-### ☀️ [Solar (PV) System Design](https://github.com/Cluod01/solar-pv-pvsyst)
+### ☀️ [Solar (PV) System Design](https://github.com/Cluod01/solar-pv-pvsyst/blob/main/README.en.md)
 Grid-connected 1 MW fixed-tilt and 1.1 MW single-axis tracker PV plant simulations and techno-economic analyses in PVsyst.
 
 `PVsyst` `Renewable Energy`
@@ -89,7 +89,7 @@ Grid-connected 1 MW fixed-tilt and 1.1 MW single-axis tracker PV plant simulatio
 </td>
 <td width="50%" valign="top">
 
-### 💡 [Power Electronics & 12 V DC Dimmer](https://github.com/Cluod01/power-electronics-psim)
+### 💡 [Power Electronics & 12 V DC Dimmer](https://github.com/Cluod01/power-electronics-psim/blob/main/README.en.md)
 Altair PSIM power electronics simulations (rectifiers, inverters, dq/PQ control, PLL) and a Proteus 12 V DC 555 PWM dimmer circuit.
 
 `Altair PSIM` `Proteus` `Power Electronics`
